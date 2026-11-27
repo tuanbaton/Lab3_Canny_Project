@@ -1,0 +1,6 @@
+﻿image,width,height,edge_pixels,total_pixels,edge_percent,mean_brightness,comment
+image.jpg,561,356,3885,199716,1.9453,122.0,Ít pixel cạnh được phát hiện
+images (1).jpg,597,335,58,199995,0.029,24.1,Ít pixel cạnh được phát hiện; ảnh rất tối nên ngưỡng 50/150 bỏ sót gần hết biên
+images (2).jpg,577,346,28633,199642,14.3422,74.0,"Nhiều pixel cạnh, ảnh có nhiều chi tiết/kết cấu"
+images (4).jpg,447,447,22545,199809,11.2833,117.9,"Nhiều pixel cạnh, ảnh có nhiều chi tiết/kết cấu"
+shapes_test.png,640,400,3033,256000,1.1848,202.9,Ít pixel cạnh được phát hiện

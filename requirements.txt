@@ -1,0 +1,8 @@
+opencv-python
+numpy
+matplotlib
+scikit-image
+pandas
+jupyter
+notebook
+ipykernel
